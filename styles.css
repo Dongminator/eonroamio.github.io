@@ -29,7 +29,7 @@ h1,h2,h3{text-wrap:balance}
 .nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
 .brand{display:flex;align-items:center;gap:10px;color:#fff}
 .brand svg{width:34px;height:34px;flex-shrink:0}
-.brand span{font-family:var(--display);font-size:21px;font-weight:700;letter-spacing:-.01em}
+.brand .wm{width:85px;height:27px}
 .nav-right{display:flex;align-items:center;gap:36px}
 .nav-links{display:flex;gap:32px;font-size:16px;font-weight:500;color:var(--ink100)}
 .nav-links a:hover{color:var(--gold)}
@@ -294,7 +294,7 @@ footer{background:var(--scrim);color:var(--ink200);padding-block:72px 44px}
 @media (max-width:600px){
   .nav{height:64px}
   .brand svg{width:30px;height:30px}
-  .brand span{font-size:20px}
+  .brand .wm{width:76px;height:24px}
   .hero-body{padding-block:28px 56px;gap:44px}
   .hero p{margin:22px 0 30px}
   .hero .btns{flex-direction:column}
