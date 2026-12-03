@@ -24,15 +24,15 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://tripforever.app"
-# Hosts a sitemap on tripforever.app may list. app.eonroam.io is allowed because
-# its robots.txt names this sitemap, which is how Google and Bing accept a
-# sitemap on another host.
-ALLOWED_HOSTS = {"tripforever.app", "app.eonroam.io"}
+# Hosts a sitemap on tripforever.app may list. go.tripforever.app is allowed
+# because its robots.txt names this sitemap, which is how Google and Bing accept
+# a sitemap on another host.
+ALLOWED_HOSTS = {"tripforever.app", "go.tripforever.app"}
 SM = "http://www.sitemaps.org/schemas/sitemap/0.9"
 IMG = "http://www.google.com/schemas/sitemap-image/1.1"
 MAX_URLS = 50000
 
-# The legal paths in this repo are redirects to app.eonroam.io and are
+# The legal paths in this repo are redirects to go.tripforever.app and are
 # noindex, so only the home page is listed.
 STATIC_PAGES = [("/", "index.html")]
 

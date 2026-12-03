@@ -8,14 +8,14 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <script>
     /*  Share links (/t/, /p/) and the iOS legal links use paths on this site,
-        and those pages belong to the web app at app.eonroam.io. _redirects
+        and those pages belong to the web app at go.tripforever.app. _redirects
         sends the share links there before this page is reached; this page
         forwards anything that still arrives, with its query and hash. */
     (function () {
       var path = location.pathname;
       var appPaths = /^\/([tp]\/[^/]+\/?|privacy(\.html)?|tos(\.html)?|copyright(\.html)?|copyright\/notice|dmca|admin\/dmca)\/?$/;
       if (appPaths.test(path)) {
-        location.replace('https://app.eonroam.io' + path + location.search + location.hash);
+        location.replace('https://go.tripforever.app' + path + location.search + location.hash);
       }
     })();
   </script>
