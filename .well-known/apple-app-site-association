@@ -5,8 +5,7 @@
                 "appIDs": ["85N86WNGB2.io.eonroam.app"],
                 "components": [
                     { "/": "/t/*", "comment": "a shared trip" },
-                    { "/": "/p/*", "comment": "a shared plan" },
-                    { "/": "/s/*", "comment": "a shared trip, old form" }
+                    { "/": "/p/*", "comment": "a shared plan" }
                 ]
             }
         ]

@@ -7,14 +7,13 @@
   <meta name="robots" content="noindex">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <script>
-    /*  Share links (/t/, /p/, /s/) and the iOS legal links use eonroam.io
-        paths, and those pages belong to the web app at app.eonroam.io.
-        Cloudflare redirects the share links before they reach GitHub Pages;
-        this page forwards anything that still arrives, with its query and
-        hash, because GitHub Pages has no server-side redirects. */
+    /*  Share links (/t/, /p/) and the iOS legal links use paths on this site,
+        and those pages belong to the web app at app.eonroam.io. _redirects
+        sends the share links there before this page is reached; this page
+        forwards anything that still arrives, with its query and hash. */
     (function () {
       var path = location.pathname;
-      var appPaths = /^\/([stp]\/[^/]+\/?|privacy(\.html)?|tos(\.html)?|copyright(\.html)?|copyright\/notice|dmca|admin\/dmca)\/?$/;
+      var appPaths = /^\/([tp]\/[^/]+\/?|privacy(\.html)?|tos(\.html)?|copyright(\.html)?|copyright\/notice|dmca|admin\/dmca)\/?$/;
       if (appPaths.test(path)) {
         location.replace('https://app.eonroam.io' + path + location.search + location.hash);
       }
@@ -32,7 +31,7 @@
 <body>
   <main>
     <h1>Page not found</h1>
-    <p>This address doesn't match any page on eonroam.io.</p>
+    <p>This address doesn't match any page on tripforever.app.</p>
     <a href="/">Go to the home page</a>
   </main>
 </body>

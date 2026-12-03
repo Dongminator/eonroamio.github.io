@@ -23,11 +23,11 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
-SITE = "https://eonroam.io"
-# Hosts a sitemap on eonroam.io may list. app.eonroam.io is allowed because
+SITE = "https://tripforever.app"
+# Hosts a sitemap on tripforever.app may list. app.eonroam.io is allowed because
 # its robots.txt names this sitemap, which is how Google and Bing accept a
 # sitemap on another host.
-ALLOWED_HOSTS = {"eonroam.io", "app.eonroam.io"}
+ALLOWED_HOSTS = {"tripforever.app", "app.eonroam.io"}
 SM = "http://www.sitemaps.org/schemas/sitemap/0.9"
 IMG = "http://www.google.com/schemas/sitemap-image/1.1"
 MAX_URLS = 50000

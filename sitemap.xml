@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap>
-    <loc>https://eonroam.io/sitemap-pages.xml</loc>
-    <lastmod>2026-11-17</lastmod>
+    <loc>https://tripforever.app/sitemap-pages.xml</loc>
+    <lastmod>2026-12-01</lastmod>
   </sitemap>
   <sitemap>
-    <loc>https://eonroam.io/sitemap-trips.xml</loc>
+    <loc>https://tripforever.app/sitemap-trips.xml</loc>
     <lastmod>2026-11-22</lastmod>
   </sitemap>
 </sitemapindex>
