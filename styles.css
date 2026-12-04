@@ -240,6 +240,7 @@ details p{margin:-8px 0 24px;font-size:16.5px;line-height:1.55;color:var(--slate
 .band h2{margin:0;font-family:var(--display);font-size:clamp(32px,4vw,52px);font-weight:700;line-height:1.06;letter-spacing:-.025em}
 .band p{margin:10px 0 0;font-size:18px;color:var(--slate)}
 .band .btn-store{border-color:#000}
+.band .btn-android{border-color:#000}
 
 /* footer */
 footer{background:var(--scrim);color:var(--ink200);padding-block:72px 44px}
@@ -324,3 +325,24 @@ footer{background:var(--scrim);color:var(--ink200);padding-block:72px 44px}
   .fbot{margin-top:44px;flex-direction:column;font-size:13px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Android waitlist */
+.btn-android{background:#000;border:1px solid rgba(255,255,255,.4);padding:0 24px 0 18px;gap:10px;cursor:pointer;font-family:inherit}
+.btn-android .s{display:flex;flex-direction:column;line-height:1.05;text-align:left}
+.btn-android .s small{font-size:11px;font-weight:500}
+.btn-android .s b{font-size:21px;font-weight:600;letter-spacing:-.01em}
+.ios [data-android]{display:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.android{width:min(440px,calc(100vw - 32px));padding:28px;border:0;border-radius:24px;background:var(--card);color:var(--ink);box-shadow:0 24px 60px rgba(0,37,46,.35)}
+.android::backdrop{background:rgba(0,37,46,.6)}
+.android h2{margin:0;font-family:var(--display);font-size:26px;font-weight:700;letter-spacing:-.02em;line-height:1.15}
+.android p{margin:10px 0 0;font-size:16px;color:var(--slate)}
+.android-field{display:block;margin-top:20px}
+.android-field input{width:100%;height:52px;padding:0 16px;border:1.5px solid var(--border);border-radius:14px;background:#fff;color:var(--ink);font:inherit;font-size:17px}
+.android-field input:focus{outline:none;border-color:var(--teal)}
+.android .android-error{margin-top:8px;font-size:14px;color:var(--coral-press)}
+.android-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:22px}
+.android-actions .btn{height:48px;padding:0 20px;border:0;border-radius:12px;font:inherit;font-weight:600;font-size:16px;cursor:pointer}
+.android-actions .btn[disabled]{opacity:.6;cursor:default}
+.btn-ghost{background:var(--sunken);color:var(--ink)}
+.btn-ghost:hover{background:var(--border)}

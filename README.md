@@ -8,7 +8,7 @@ also answers on eonroam.io. The web app itself lives at **go.tripforever.app** a
 | File | What it is |
 | --- | --- |
 | `index.html` | The home page |
-| `styles.css`, `site.js` | Its styles and the phone menu |
+| `styles.css`, `site.js` | Its styles, the phone menu, and the Android waitlist dialog |
 | `_redirects` | Cloudflare path redirects: `/t/*` and `/p/*` to go.tripforever.app (below) |
 | `404.html` | Not-found page; forwards app paths to go.tripforever.app (below) |
 | `privacy/`, `tos/`, `copyright/`, `copyright/notice/`, `dmca/` | Redirects to the same page on go.tripforever.app |
@@ -25,6 +25,13 @@ python3 -m http.server 3017 --directory eonroam.io-www
 ```
 
 `http.server` reads neither `_redirects` nor `404.html`, so the redirects below only work on Cloudflare.
+
+## Android waitlist
+
+Every "Coming soon on Android" badge, the footer's Android app link and `tripforever.app/#android` open
+one dialog that posts the email to `POST https://api.tripforever.app/api/v1/android-waitlist`
+(`http://localhost:3000` when the page is on localhost). On an Android phone that badge comes first. On iPhone and iPad (an inline script in `<head>` adds `ios` to `<html>`) every Android entry point is hidden.
+The list is read with `GET /api/v1/admin/android-waitlist` (eonroam.io-api).
 
 ## Redirects
 
